@@ -5,26 +5,13 @@
         <TargetFramework>net9.0</TargetFramework>
         <ImplicitUsings>enable</ImplicitUsings>
         <Nullable>enable</Nullable>
+        <TieredPGO>true</TieredPGO>
+        <ServerGarbageCollector>false</ServerGarbageCollector>
+        <ConcurrentGarbageCollection>false</ConcurrentGarbageCollection>
     </PropertyGroup>
 
     <ItemGroup>
-      <None Update="Day01\input.txt">
-        <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-      </None>
-    </ItemGroup>
-
-    <ItemGroup>
-      <Compile Update="Day01\Day01.cs">
-        <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-      </Compile>
-    </ItemGroup>
-
-    <ItemGroup>
       <PackageReference Include="SuperLinq" Version="6.2.0" />
-    </ItemGroup>
-
-    <ItemGroup>
-      <Folder Include="2024\" />
     </ItemGroup>
 
 </Project>
